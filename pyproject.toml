@@ -1,0 +1,10 @@
+[project]
+name = "jumpshot-oracle"
+version = "0.1.0"
+description = "LLM-based NBA game winner predictor using historical box scores"
+requires-python = ">=3.12"
+dependencies = [
+    "nba-api>=1.11.4",
+    "openai>=2.24.0",
+    "pandas>=3.0.1",
+]
